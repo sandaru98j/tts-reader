@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Kokoro model & voice files (downloaded via setup.sh)
+*.onnx
+*.bin
+
+# Editor / OS clutter
+.DS_Store
+*.swp
+*.tmp
